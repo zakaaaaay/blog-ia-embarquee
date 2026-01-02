@@ -1,0 +1,41 @@
+---
+import Layout from '../layouts/BlogPost.astro';
+import aboutImg from '../assets/blog-placeholder-about.jpg';
+---
+
+<Layout
+	title="About Me"
+	description="About Zakaria - Embedded Systems Engineer"
+	pubDate={new Date('January 02 2026')}
+	heroImage={aboutImg}
+>
+	<p>
+		Hello! 👋 I'm <strong>Zakaria</strong>, a Master's Student in <strong>Embedded Systems</strong> based in Oran, Algeria.
+	</p>
+
+	<p>
+		Passionate about the intersection of hardware and software, I specialize in <strong>Real-Time Operating Systems (FreeRTOS)</strong> and <strong>Computer Vision</strong>. My goal is to bridge the gap between low-level electronics and modern Artificial Intelligence.
+	</p>
+
+	<h3>🛠 My Tech Stack</h3>
+	<ul>
+		<li><strong>Microcontrollers:</strong> ESP32, STM32, PIC, ARM Cortex-M.</li>
+		<li><strong>Programming:</strong> C, C++, Python, Assembly.</li>
+		<li><strong>AI & Vision:</strong> OpenCV, TinyML, TensorFlow Lite.</li>
+		<li><strong>Tools:</strong> VS Code (PlatformIO), Git, KiCad.</li>
+	</ul>
+
+	<h3>🚀 Why this blog?</h3>
+	<p>
+		I created this platform to document my projects and share tutorials on:
+	</p>
+	<ul>
+		<li>Running AI models on edge devices (TinyML).</li>
+		<li>Optimizing C++ code for constrained environments.</li>
+		<li>Building IoT solutions that actually work.</li>
+	</ul>
+
+	<p>
+		I am currently open to <strong>Freelance opportunities</strong> and technical collaborations. Feel free to reach out!
+	</p>
+</Layout>
